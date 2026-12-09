@@ -3,69 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UMUKUNZI David - Portfolio</title>
+    <title>UMUKUNZI David | Software Engineering Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <a href="index.html" class="logo">UMUKUNZI David</a>
-        <nav>
-            <a href="index.html" class="active">Home</a>
-            <a href="about.html">About</a>
-            <a href="github.html">Git &amp; GitHub</a>
-            <a href="editor.html">Code Editor</a>
-            <a href="website.html">Website</a>
-            <a href="speaking.html">Public Speaking</a>
-        </nav>
+        <div class="header-inner">
+            <a href="index.html" class="logo">UMUKUNZI David</a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="github.html">Git &amp; GitHub</a>
+                <a href="editor.html">Code Editor</a>
+                <a href="website.html">Projects &amp; Web</a>
+                <a href="speaking.html">Public Speaking</a>
+            </nav>
+        </div>
     </header>
 
     <main class="container">
         <section class="hero">
-            <img src="me (1).jpg" alt="UMUKUNZI David" class="profile-pic">
+            <img src="me.jpg" alt="UMUKUNZI David" class="profile-pic">
             <div class="hero-text">
+                <span class="status-badge">Year 2 Software Engineering &bull; University of Rwanda</span>
                 <h1>UMUKUNZI David</h1>
-                <p class="subtitle">Software Engineering Student | Aspiring Software Engineer | Web &amp; Mobile Developer</p>
+                <p class="subtitle">Aspiring Software Engineer | Web &amp; Mobile Application Developer</p>
                 <p class="bio">
-                    Hello! My name is UMUKUNZI David, and I am a Year 2 Software Engineering student at the University of Rwanda - College of Science and Technology. I am passionate about software development, web technologies, mobile applications, and building practical digital tools. I enjoy turning ideas into working code and solving real-world problems through clean design and reliable systems. My journey involves developing web platforms and Android apps, practicing programming across multiple languages, and improving my communication skills. My long-term ambition is to become a skilled Software Engineer who creates impactful software solutions for my community and beyond.
+                    Hello! My name is UMUKUNZI David, and I am a Year 2 Software Engineering student at the University of Rwanda - College of Science and Technology. I am passionate about software engineering, full-stack web development, mobile applications, and designing reliable digital tools. I enjoy turning practical ideas into clean, working software that solves everyday problems. My journey combines academic foundations in programming and systems with hands-on projects and public speaking training. My long-term ambition is to become a skilled Software Engineer who builds meaningful technology solutions for communities in Rwanda and beyond.
                 </p>
+                <div class="hero-actions">
+                    <a href="website.html" class="btn-primary">Explore My Projects</a>
+                    <a href="https://github.com/umukunzidavid" target="_blank" class="btn-secondary">GitHub Profile</a>
+                </div>
             </div>
         </section>
 
         <section>
-            <h2 class="section-title">My Documentation</h2>
-            <p class="section-intro">
-                Welcome to my learning portfolio! This website documents my academic journey, software projects, development tools, and personal growth as a Software Engineering student. Documenting what I build helps me strengthen my technical foundation and share my progress with others.
-            </p>
+            <div class="section-header">
+                <h2 class="section-title">My Engineering Documentation</h2>
+                <p class="section-intro">
+                    Welcome to my learning and project portfolio. This space documents my coursework, software builds, development workflow, and personal growth as an aspiring Software Engineer.
+                </p>
+            </div>
 
             <div class="cards-grid">
                 <a href="about.html" class="card">
-                    <h3>About Me</h3>
-                    <p>My background at the University of Rwanda, programming languages, technical skills, and career ambitions in software engineering.</p>
+                    <div>
+                        <span class="card-tag">Profile</span>
+                        <h3>About Me</h3>
+                        <p>My academic path at UR-CST, core programming languages, technical stack, and long-term engineering goals.</p>
+                    </div>
+                    <span class="card-link">Read more &rarr;</span>
                 </a>
 
                 <a href="github.html" class="card">
-                    <h3>Git and GitHub</h3>
-                    <p>How I manage version control, organize repositories, automate web deployments, and host my projects on GitHub.</p>
+                    <div>
+                        <span class="card-tag">Workflow</span>
+                        <h3>Git and GitHub</h3>
+                        <p>How I use version control, branches, and GitHub Actions to manage repositories and automate web deployments.</p>
+                    </div>
+                    <span class="card-link">Read more &rarr;</span>
                 </a>
 
                 <a href="editor.html" class="card">
-                    <h3>Code Editor</h3>
-                    <p>How I set up Visual Studio Code with Flutter, Dart, and web development extensions to write and test my code efficiently.</p>
+                    <div>
+                        <span class="card-tag">Environment</span>
+                        <h3>Code Editor</h3>
+                        <p>My Visual Studio Code configuration with Flutter, Dart, and web tools for efficient coding and debugging.</p>
+                    </div>
+                    <span class="card-link">Read more &rarr;</span>
                 </a>
 
                 <a href="website.html" class="card">
-                    <h3>Building My Projects &amp; Website</h3>
-                    <p>My journey building NutriKits Rwanda, the Tailor Book Android app, and this personal HTML and CSS portfolio site.</p>
+                    <div>
+                        <span class="card-tag">Builds</span>
+                        <h3>Projects &amp; Website</h3>
+                        <p>A closer look at NutriKits Rwanda, the Tailor Book Android app, Foodbox, and how I built this portfolio.</p>
+                    </div>
+                    <span class="card-link">View projects &rarr;</span>
                 </a>
 
                 <a href="speaking.html" class="card">
-                    <h3>Public Speaking</h3>
-                    <p>My communication and leadership growth through Toastmasters training at the University of Rwanda.</p>
+                    <div>
+                        <span class="card-tag">Leadership</span>
+                        <h3>Public Speaking</h3>
+                        <p>Developing structured communication and presentation confidence through Toastmasters at the University of Rwanda.</p>
+                    </div>
+                    <span class="card-link">Read more &rarr;</span>
                 </a>
             </div>
         </section>
     </main>
+
+    <footer>
+        <div class="footer-inner">
+            <span>&copy; 2026 UMUKUNZI David &bull; Kigali, Rwanda</span>
+            <a href="https://github.com/umukunzidavid" target="_blank">github.com/umukunzidavid</a>
+        </div>
+    </footer>
 
 </body>
 </html>
